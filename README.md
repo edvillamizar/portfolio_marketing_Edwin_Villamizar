@@ -2,7 +2,7 @@
 
 Portfolio web con mi caso de marketing digital (Instagram y Meta Ads para una marca de moda propia) y las webs que he construido para negocios locales.
 
-**Web en vivo:** [TU-URL-AQUÍ](https://TU-URL-AQUI)
+**Web en vivo:** (https://portfolio-marketing-edwin-villamizar.pages.dev/)
 
 ## Contenido
 
